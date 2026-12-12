@@ -1,4 +1,4 @@
-// Token Radar v2 entry (Node 22, standard library only).
+// Token Radar v3 entry (Node 22, standard library only).
 //
 // Reads the sealed snapshot from /input/snapshot.json (or --input), scores
 // every rankable pre-token protocol with the model in lib/model.ts, writes
